@@ -1,0 +1,198 @@
+KAREZ-26 by Muhammad Abdullah, CMS ID 602525.
+>> ID 602525
+--- PART 0: PERSONAL PARAMETERS ---
+   N = 12
+ PCT = 49
+ VAR = 1
+   M = 15
+   Q = 12500
+   R = 12
+   C = 19
+  SM = 6
+ DIR = 5
+  KW = 4
+  KB = 3
+  NR = 8
+   K = 20
+P0 SIGNATURE = 202366472
+>> ALL
+--- PART 0: PERSONAL PARAMETERS ---
+   N = 12
+ PCT = 49
+ VAR = 1
+   M = 15
+   Q = 12500
+   R = 12
+   C = 19
+  SM = 6
+ DIR = 5
+  KW = 4
+  KB = 3
+  NR = 8
+   K = 20
+P0 SIGNATURE = 202366472
+--- PART 1: PEOPLE OF THE VALLEY ---
+No  Code    Type   Size     Demand      Location
+ 1  PD-890  S      1299      25980  (77, 86)
+ 2  NW-374  R      3839     287925  (27, 30)
+ 3  OV-223  R      4767     357525  (90, 69)
+ 4  WN-767  S       273       5460  (73, 31)
+ 5  VG-352  R      4363     327225  (54, 77)
+ 6  GB-125  F        10      30000  (86, 30)
+ 7  OP-597  H       301      36120  (83, 26)
+ 8  GO-941  F        21      63000  (87, 40)
+ 9  OR-706  H        69       8280  (27, 65)
+10  DP-497  S       863      17260  (48, 14)
+11  NF-409  H       140      16800  (76, 84)
+12  XO-885  S       848      16960  (55, 31)
+Type H: 3 mohallas, demand = 61200
+Type S: 4 mohallas, demand = 65660
+Type R: 3 mohallas, demand = 972675
+Type F: 2 mohallas, demand = 93000
+Total demand D = 1192535
+P1 SIGNATURE = 147144557
+--- PART 2: SHARING THE WATER FAIRLY ---
+Available V = 584342 litres
+Policy A order: 7 11 9 1 10 12 4 3 5 2 8 6
+No   Demand    Policy A    Policy B    Policy C
+ 1    25980       25980       12730       12013
+ 2   287925           0      141083      133140
+ 3   357525      357525      175187      165324
+ 4     5460        5460        2676        2525
+ 5   327225       99957      160340      151313
+ 6    30000           0       14700       13872
+ 7    36120       36120       17699       36120
+ 8    63000           0       30870       29132
+ 9     8280        8280        4057        8280
+10    17260       17260        8457        7981
+11    16800       16800        8232       16800
+12    16960       16960        8311        7842
+Measures A: FULL=8 ZERO=3 MIN%=0 AVG%=69
+Measures B: FULL=0 ZERO=0 MIN%=48 AVG%=48
+Measures C: FULL=3 ZERO=0 MIN%=46 AVG%=59
+X=48695: ans=8, binary=4 cmps, linear=9 cmps
+X=50000: ans=8, binary=4 cmps, linear=9 cmps
+X=250000: ans=9, binary=3 cmps, linear=10 cmps
+P2 SIGNATURE = 567540591
+--- PART 3: THE EMERGENCY TANKER ---
+Request 1: 7200 L, priority 5
+Request 2: 1800 L, priority 8
+Request 3: 7300 L, priority 6
+Request 4: 6800 L, priority 1
+Request 5: 7600 L, priority 3
+Request 6: 1500 L, priority 8
+Request 7: 7700 L, priority 5
+Request 8: 3600 L, priority 3
+Request 9: 6900 L, priority 8
+Request 10: 7200 L, priority 2
+Request 11: 3700 L, priority 1
+Request 12: 7100 L, priority 7
+Request 13: 8400 L, priority 4
+Request 14: 3400 L, priority 4
+Request 15: 2000 L, priority 6
+Best group: 2 6 9 15 (12200 litres, priority 30)
+Calls: V1=65535, V2=759, V3=354
+SAME ANSWER IN ALL VERSIONS: YES
+Small test Q4=11550, best group: 2 3 (9100 litres, priority 14), 21 calls
+P3 SIGNATURE = 884900137
+--- PART 4: MAP THE VALLEY ---
+Height Map:
+ 328 330 343 345 330 298 270 256 259 275 276 256 247 257 279 301 312 323 333
+ 313 320 336 345 330 298 267 255 252 274 268 255 247 261 287 303 313 315 326
+ 332 337 359 370 359 328 298 279 279 290 293 280 284 302 326 343 342 344 348
+ 354 362 380 391 381 353 324 309 299 314 311 311 314 334 359 373 379 376 383
+ 376 380 392 398 385 364 342 329 323 331 336 331 337 351 374 396 407 415 420
+ 387 386 390 387 376 357 343 336 329 345 347 349 346 359 380 408 432 446 457
+ 389 384 380 372 356 341 329 322 320 336 350 350 354 361 383 412 442 465 479
+ 393 384 375 361 345 329 315 306 300 324 341 356 361 371 383 408 438 466 484
+ 402 390 377 362 347 332 317 305 299 321 348 369 385 387 391 403 430 462 487
+ 416 402 386 372 362 352 340 329 322 347 375 402 417 416 406 410 436 473 502
+ 434 419 404 393 389 384 376 367 363 387 416 442 454 445 429 429 457 499 530
+ 451 437 423 416 413 412 405 399 395 420 447 470 478 466 449 450 479 521 552
+Flow Map:
+v v < > > > > v v < > > o W < < < < < 
+o < W > > > > > o < > > o < < < < < < 
+^ ^ ^ ^ > > ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ 
+^ ^ ^ ^ > > ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ # 
+^ ^ < > > > ^ ^ ^ ^ ^ ^ ^ ^ < ^ ^ ^ < 
+^ ^ v v v v v v v < ^ ^ ^ < < < ^ ^ ^ 
+> > > W > v v v v < < ^ ^ < < < < < ^ 
+> > > > > > > > v < < < ^ < < < < < < 
+W > > > > > > > o < < < # ^ ^ < < < < 
+> > > > ^ ^ ^ ^ ^ ^ < ^ < ^ ^ ^ < < < 
+^ ^ ^ # ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ < < < 
+^ ^ ^ > ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ < < < 
+Basin Map:
+F F F C C C C C C C A A A D D D D D D 
+F F G C C C C C C C B B B B B B B B B 
+F F G C C C C C C C B B B B B B B B B 
+F F G C C C C C C C B B B B B B B B # 
+F F F C C C C C C C B B B B B B B B B 
+F F H H E E E E E E B B B B B B B B B 
+H H H H E E E E E E E B B B B B B B B 
+E E E E E E E E E E E E B B B B B B B 
+I E E E E E E E E E E E # B B B B B B 
+E E E E E E E E E E E E E B B B B B B 
+E E E # E E E E E E E E E B B B B B B 
+E E E E E E E E E E E E E B B B B B B 
+Basin  Sink      Height  Type     Cells      Water
+  A    ( 0,12)     247  NATURAL      3      44400
+  B    ( 1,12)     247  NATURAL     83     548800
+  C    ( 1, 8)     252  NATURAL     35     531200
+  D    ( 0,13)     257  WELL         6      56400
+  E    ( 8, 8)     299  NATURAL     74     514400
+  F    ( 1, 0)     313  NATURAL     14     120800
+  G    ( 1, 2)     336  WELL         3      33600
+  H    ( 6, 3)     372  WELL         6      39600
+  I    ( 8, 0)     402  WELL         1       1600
+Calls with memory = 441, without memory = 1388
+P4 SIGNATURE = 603508303
+--- PART 5: CONNECT THE RESERVOIRS ---
+Pipes (16): AB AD AG AH BC BE BH CE CG DF DG DH EG EH FH GH
+Matrix A:
+ 0 1 0 1 0 0 1 1
+ 1 0 1 0 1 0 0 1
+ 0 1 0 0 1 0 1 0
+ 1 0 0 0 0 1 1 1
+ 0 1 1 0 0 0 1 1
+ 0 0 0 1 0 0 0 1
+ 1 0 1 1 1 0 0 1
+ 1 1 0 1 1 1 1 0
+Diagonal of A^2: 4 4 3 4 4 2 5 6
+Matrix W = A^K:
+  767659  174764  547355  399207  838920  821171  537419  247794
+  174764  272857  997441  601486  154325   63519  385173  142209
+  547355  997441  865250  800683  492575  150205  845804  907181
+  399207  601486  800683  755975  199126   18718  649930  366652
+  838920  154325  492575  199126  886826  425950  574519  579362
+  821171   63519  150205   18718  425950  736695  218392  346372
+  537419  385173  845804  649930  574519  218392  653346  112483
+  247794  142209  907181  366652  579362  346372  112483  917790
+Multiplications: Method 1 = 19, Method 2 = 5
+Plans: det = 2487 (det calls 8660), brute = 2487 (groups checked 11440)
+P5 SIGNATURE = 389249239
+--- PART 6: SMS REPORT & BASIN SUPPLY ---
+Report: KAREZ602525:3F7C3A6D/2FG7C9B/2FG7C9B/2FG7C8B#/3F7C9B/2F2H6E9B/4H7E8B/12E7B/I11E#6B/13E6B/3E#9E6B/13E6B
+Length=102, SMS=1, Hash=803754614
+ROUND TRIP: OK
+No  Code    Basin   Demand     Received   Pct
+ 1  PD-890    B      25980       19377   74%
+ 2  NW-374    C     287925      287925  100%
+ 3  OV-223    B     357525      266658   74%
+ 4  WN-767    E       5460        5460  100%
+ 5  VG-352    B     327225      244059   74%
+ 6  GB-125    E      30000       30000  100%
+ 7  OP-597    E      36120       36120  100%
+ 8  GO-941    E      63000       63000  100%
+ 9  OR-706    B       8280        6176   74%
+10  DP-497    H      17260       17260  100%
+11  NF-409    B      16800       12530   74%
+12  XO-885    E      16960       16960  100%
+Total delivered=1005525, cut off=0, water left=885275
+P6 SIGNATURE = 570777983
+P0=202366472 P1=147144557 P2=567540591 P3=884900137 P4=603508303 P5=389249239 P6=570777983 FINAL=584717485
+>> FIND PD-890
+FOUND mohalla 1: PD-890, type S, size 1299, demand 25980, loc (77,86) in 2 comparisons
+>> FIND ZZ-999
+NOT FOUND: ZZ-999 (4 comparisons)
+>> QUIT

@@ -1,0 +1,52 @@
+KAREZ-26 by Muhammad Abdullah, CMS ID 602525.
+>> BADCMD
+ERROR: unknown command
+>> PARAMS
+ERROR: give ID first
+>> ID
+ERROR: missing value
+>> ID 12AB
+ERROR: bad number
+>> ID 1000000
+ERROR: ID must be from 0 to 999999
+>> ID 602525
+--- PART 0: PERSONAL PARAMETERS ---
+   N = 12
+ PCT = 49
+ VAR = 1
+   M = 15
+   Q = 12500
+   R = 12
+   C = 19
+  SM = 6
+ DIR = 5
+  KW = 4
+  KB = 3
+  NR = 8
+   K = 20
+P0 SIGNATURE = 202366472
+>> TESTMAP 5 5
+Flow Map:
+v v < > o 
+o < < > o 
+^ ^ ^ ^ ^ 
+^ ^ ^ ^ ^ 
+^ ^ < > ^ 
+Basin Map:
+A A A B B 
+A A A C C 
+A A A C C 
+A A A C C 
+A A A C C 
+Basin  Sink      Height  Type     Cells      Water
+  A    ( 1, 0)     313  NATURAL     15          0
+  B    ( 0, 4)     330  NATURAL      2          0
+  C    ( 1, 4)     330  NATURAL      8          0
+Calls with memory = 47, without memory = 78
+>> TESTPIPES 4 3
+TESTPIPES (4 reservoirs, 3 pipes): det = 1 (calls 10), brute = 1 (groups 1)
+>> TESTPIPES 4 6
+TESTPIPES (4 reservoirs, 6 pipes): det = 16 (calls 10), brute = 16 (groups 20)
+>> TESTPIPES 5 10
+TESTPIPES (5 reservoirs, 10 pipes): det = 125 (calls 41), brute = 125 (groups 210)
+>> QUIT
